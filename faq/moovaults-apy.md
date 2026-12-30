@@ -35,3 +35,18 @@ A typical investment does not just pay out on a yearly basis, but in smaller ter
 
 
 
+
+
+### Reward accrual and reinvestment
+
+A strategy can accrue rewards before it harvests and reinvests them. In the formula above, `n` counts reinvestments per year. It does not count how often rewards accrue.
+
+For the same hypothetical 100 tokens and constant 100% nominal APR over one year, the gross comparison is:
+
+| Reinvestment schedule | Ending balance |
+| --- | ---: |
+| None | 200.00 tokens |
+| Monthly (12 times) | 261.30 tokens |
+| Daily (365 times) | 271.46 tokens |
+
+The table assumes each period earns an equal share of the nominal annual rate and excludes fees. Actual reward rates, harvest timing, and costs can vary. See [Strategy Contract](../developer-documentation/strategy-contract.md) for the harvest and reinvestment steps.
